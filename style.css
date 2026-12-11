@@ -3,7 +3,7 @@ body {
   color: #fff8eb;
   font-family: Georgia, serif;
   background:
-    linear-gradient(rgba(20, 24, 20, 0.45), rgba(20, 24, 20, 0.8)),
+    linear-gradient(rgba(20, 24, 20, 0.2), rgba(20, 24, 20, 0.5)),
     url("./Screenshot 2026-12-02 101130.png") center / cover fixed no-repeat;
 }
 
